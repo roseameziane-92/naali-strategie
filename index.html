@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="fr" class="js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Naali — Stratégie R2 : reprendre la parole, reprendre la main</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F7F3ED,#151311);--sand:light-dark(#EDE5D9,#201D1A);--card:light-dark(#FFFCF7,#29251F);--ink:light-dark(#1E1C1A,#F3EEE7);--muted:light-dark(#57504A,#C9C0B5);--line:light-dark(#DCD2C4,#3A3530);--saf:#F2C230;--saf2:#E0A91C;--car:light-dark(#8E1F24,#F2989B);--night:#1B1916}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.62 Inter,Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(56px,8vw,120px) max(5vw,16px)}.in{max-width:1200px;margin:0 auto}
+h1,h2,h3{margin:0;text-wrap:balance}h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:clamp(36px,5vw,64px);line-height:1.02;letter-spacing:-.01em;margin-bottom:18px}h2 em,h1 em{font-style:italic;color:var(--car)}h3{font-size:18px;font-weight:600;line-height:1.3;margin-bottom:6px}
+p{margin:0 0 12px;max-width:68ch}.k{font-size:14px;font-weight:600;color:var(--car);margin-bottom:14px;display:flex;align-items:center;gap:10px}.k::before{content:"";width:28px;height:2px;background:currentColor}.lead{font-size:clamp(18px,1.6vw,21px);color:var(--muted);max-width:60ch;margin-bottom:40px}
+.scroll{overflow-x:auto}html{scroll-padding-top:70px;scroll-behavior:smooth}
+table{border-collapse:collapse;width:100%;font-size:15.5px}th{text-align:left;font-size:13.5px;font-weight:600;color:var(--car);padding:10px 12px;border-bottom:2px solid var(--ink)}td{padding:12px;border-bottom:1px solid var(--line);vertical-align:top}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;font-weight:600;font-size:13px;color:var(--car)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="threads" viewBox="0 0 600 60"><g fill="none" stroke-linecap="round"><path d="M0 34C80 10 140 52 220 30S360 8 430 34 560 50 600 22" stroke="#B3262C" stroke-width="2.4"/><path d="M20 44C100 24 170 58 250 38S390 18 470 40 570 46 600 36" stroke="#8E1F24" stroke-width="1.6"/><path d="M0 22C90 40 160 8 240 24S380 46 460 22 560 12 600 30" stroke="#D9472F" stroke-width="1.2" opacity=".8"/></g></symbol>
+</defs></svg>
+
+<style>
+.hero{background:var(--night);color:#F6F2EC;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:min(92vh,860px)}
+.hero .txt{padding:clamp(32px,5vw,72px) max(5vw,16px);display:flex;flex-direction:column;justify-content:space-between;gap:40px}
+.logo{font-family:'Cormorant Garamond',Georgia,serif;font-size:46px;font-weight:500;line-height:1}
+.hero .k{color:var(--saf)}.hero h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:clamp(48px,7vw,104px);line-height:.95;letter-spacing:-.02em;margin-bottom:28px}.hero h1 em{color:var(--saf)}
+.hero .lead{color:#CFC7BC;margin-bottom:0}
+.meta{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:14.5px;color:#A79E93;border-top:1px solid #3A3530;padding-top:18px}.meta b{color:#F6F2EC;font-weight:600}
+.photo{position:relative;background:#2a211c url(safran.jpg) center/cover no-repeat}.photo::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--night) 0%,rgba(27,25,22,0) 30%)}
+.photo .stamp{position:absolute;right:clamp(16px,3vw,40px);bottom:clamp(16px,3vw,40px);background:var(--saf);color:#1E1C1A;border-radius:50%;width:150px;height:150px;display:grid;place-items:center;text-align:center;font-family:'Cormorant Garamond',Georgia,serif;font-size:22px;font-weight:600;line-height:1.05;padding:18px;transform:rotate(-8deg);box-shadow:0 16px 40px rgba(0,0,0,.35)}
+@media(max-width:820px){.hero{grid-template-columns:1fr;min-height:0}.photo{height:62vw;min-height:300px;order:-1}.photo::before{background:linear-gradient(0deg,var(--night) 0%,rgba(27,25,22,0) 40%)}.photo .stamp{width:116px;height:116px;font-size:17px}}
+</style>
+<header class="hero">
+<div class="txt">
+<span class="logo">naali</span>
+<div>
+<div class="k">Rendez-vous R2 · 11 décembre 2026 · confidentiel</div>
+<h1>Reprendre la parole. <em>Reprendre la main.</em></h1>
+<p class="lead">Une stratégie sur mesure pour passer le cap de la trésorerie avant le 20 décembre, puis faire de Naali la marque que les Français soutiennent d’ici mai 2027. Neuf leviers, un seul récit.</p>
+</div>
+<div class="meta"><span>Pour <b>Nadir Tayach</b> et <b>Abder Nour Ebad</b></span><span>Proposé par <b>Azetta Agency</b></span></div>
+</div>
+<div class="photo" role="img" aria-label="Visuel de la marque Naali"><div class="stamp">La marque<br>du peuple</div></div>
+</header>
+
+<style>
+.marq{background:var(--saf);color:#1E1C1A;overflow:hidden;white-space:nowrap;border-block:1px solid #1E1C1A22}.marq div{display:inline-flex;gap:42px;padding:14px 0;animation:mq 38s linear infinite;font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;font-weight:600;font-style:italic}.marq span::after{content:"✦";font-style:normal;font-size:16px;margin-left:42px;vertical-align:4px}
+@keyframes mq{to{transform:translateX(-50%)}}
+#prog{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--car);z-index:9}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}.js .rv.vis{opacity:1;transform:none}
+.hero h1{animation:up 1s cubic-bezier(.2,.7,.2,1) both}.hero .lead{animation:up 1s .2s cubic-bezier(.2,.7,.2,1) both}.photo{animation:zoom 2.4s ease-out both}.photo .stamp{animation:spin 24s linear infinite}
+@keyframes up{from{opacity:0;transform:translateY(30px)}}@keyframes zoom{from{background-size:115%}}@keyframes spin{from{transform:rotate(-8deg)}to{transform:rotate(352deg)}}
+nav.toc a.act{background:var(--night);color:#F6F2EC}
+.card,.mo,.ob,.day,.og{will-change:transform}
+.day{transition:transform .25s,box-shadow .25s}.day:hover{transform:translateY(-4px) rotate(-.6deg);box-shadow:0 14px 30px rgba(0,0,0,.12)}
+.ob{transition:transform .3s}.ob:hover{transform:translateY(-4px)}
+.acts li{transition:background .25s,padding .25s}.acts li:hover{background:color-mix(in srgb,var(--saf) 14%,transparent);padding-left:8px}
+</style>
+<div id="prog" aria-hidden="true"></div>
+<div class="marq" aria-hidden="true"><div><span>Le mérite</span><span>La preuve</span><span>Le peuple</span><span>Fabriqué à Lyon</span><span>200 000 clients</span><span>1 700 pharmacies</span><span>La marque du peuple</span><span>Le mérite</span><span>La preuve</span><span>Le peuple</span><span>Fabriqué à Lyon</span><span>200 000 clients</span><span>1 700 pharmacies</span><span>La marque du peuple</span></div></div>
+<style>
+nav.toc{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav.toc .scroll{display:flex;gap:2px;padding:6px max(5vw,16px);scrollbar-width:none}nav.toc a{flex:none;white-space:nowrap;color:var(--ink);text-decoration:none;font-size:14.5px;padding:11px 13px;border-radius:999px}nav.toc a:hover,nav.toc a:focus-visible{background:var(--sand);outline:none}
+@media(max-width:900px){nav.toc{position:static}}
+</style>
+<nav class="toc" aria-label="Sommaire"><div class="scroll">
+<a href="#ecoute">Ce que j’ai entendu</a><a href="#douleurs">Les douleurs</a><a href="#diagnostic">Diagnostic</a><a href="#objectifs">Objectifs</a><a href="#recit">Le récit</a><a href="#dispositif">Le dispositif</a><a href="#storytelling">Storytelling</a><a href="#dirigeant">Dirigeants</a><a href="#influence">Influence</a><a href="#rp">RP et podcasts</a><a href="#ads">Trusted ads</a><a href="#social">Social</a><a href="#crm">CRM</a><a href="#pharma">Pharmacies</a><a href="#communaute">Communauté</a><a href="#exemple">Exemple : un film</a><a href="#avent">Avent</a><a href="#sprint">Sprint J-9</a><a href="#route">Jusqu’en mai</a><a href="#pilotage">Pilotage</a><a href="#demain">Demain</a>
+</div></nav>
+
+<style>
+.rest{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));border-top:2px solid var(--ink)}
+.rest>div{padding:26px 24px 26px 0;border-bottom:1px solid var(--line)}.rest .k{margin-bottom:8px}.rest .q{font-family:'Cormorant Garamond',Georgia,serif;font-size:27px;font-weight:600;line-height:1.12;margin-bottom:10px}.rest p{color:var(--muted);font-size:15.5px;margin:0}
+.thread{display:block;width:min(420px,70%);height:42px;margin:0 0 26px}
+</style>
+<section class="band" id="ecoute"><div class="in">
+<div class="k">Ce que j’ai entendu</div>
+<h2>Ton diagnostic, <em>avec tes mots</em></h2>
+<svg class="thread" aria-hidden="true"><use href="#threads"/></svg>
+<div class="rest">
+<div><div class="k">Ta douleur n°1</div><p class="q">« La trésorerie. Il y a un risque de cessation de paiements. »</p><p>Et juste derrière : « être pris pour un criminel sans pouvoir parler ».</p></div>
+<div><div class="k">Ce que tu veux</div><p class="q">Une love brand, « la marque du peuple ».</p><p>Une levée à 2 M€, au moins 10 M€ de CA en 2027 (18 M€ en vrai objectif), et qu’on te laisse lancer tes produits.</p></div>
+<div><div class="k">Ce qui bloque</div><p class="q">Une histoire forte, pas encore cadrée, prouvée et portée.</p><p>Les médias refusent, la levée plafonne à 70 k€, et toute l’équipe com vient de partir.</p></div>
+<div><div class="k">Donc on commence par</div><p class="q">La trésorerie, avant le 20 décembre.</p><p>Des ventes et des investisseurs tout de suite. Réputation et médias se construisent en parallèle.</p></div>
+</div>
+</div></section>
+
+<style>
+.sand{background:var(--sand)}
+.fam{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}.fam button{font:inherit;font-size:15px;min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}.fam button[aria-pressed=true]{background:var(--night);color:#F6F2EC;border-color:var(--night)}.fam button:focus-visible{outline:3px solid var(--saf);outline-offset:2px}
+.tag{display:inline-block;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--saf);color:#1E1C1A;white-space:nowrap}
+.lv{display:inline-block;font-size:12.5px;padding:2px 9px;border-radius:999px;border:1px solid var(--line);color:var(--muted);white-space:nowrap;margin:2px 4px 2px 0}
+#ptab td:first-child{width:110px}#ptab td:nth-child(2){width:32%;font-weight:600}#ptab td:nth-child(3){color:var(--muted)}#ptab td:last-child{width:200px}
+</style>
+<section class="band sand" id="douleurs"><div class="in">
+<div class="k">Toutes les douleurs, sans en oublier une</div>
+<h2>Dix-neuf blessures, <em>une réponse pour chacune</em></h2>
+<p class="lead">Elles se nourrissent entre elles : pas de trésorerie, donc plus d’équipe com, donc moins de visibilité, donc moins de ventes. Chaque douleur est reliée au levier qui la traite.</p>
+<div class="fam" role="group" aria-label="Filtrer par famille" id="fam"></div>
+<div class="scroll"><table class="stack" id="ptab"><thead><tr><th>Famille</th><th>La douleur</th><th>Notre réponse</th><th>Leviers</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<style>
+.dark{background:var(--night);color:#F6F2EC}.dark .k{color:var(--saf)}.dark .lead{color:#CFC7BC}.dark h2 em{color:var(--saf)}
+.quote{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(32px,4.4vw,58px);font-weight:500;font-style:italic;line-height:1.08;max-width:24ch;margin:0 0 56px;text-wrap:balance}
+.figs{display:grid;gap:clamp(20px,3vw,40px);grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}.fg b{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(52px,6vw,84px);font-weight:600;line-height:.95;color:var(--saf);white-space:nowrap;margin-bottom:12px}.fg span{color:#CFC7BC;font-size:16px;display:block;border-top:1px solid #3A3530;padding-top:12px}
+</style>
+<section class="band dark" id="diagnostic"><div class="in">
+<div class="k">Le diagnostic</div>
+<p class="quote">« Ton problème, ce n’est pas l’histoire. C’est qu’elle n’est pas encore cadrée, prouvée et portée au bon moment, au bon endroit. »</p>
+<div class="figs">
+<div class="fg"><b>55 € → 22 €</b><span>Coût d’acquisition d’un client avant et après ta prise de parole. La conversion s’est normalisée.</span></div>
+<div class="fg"><b>~<span data-c="3000">3 000</span></b><span>Commentaires de soutien : entrepreneurs, clients, anonymes. Un capital à transformer en ambassadeurs.</span></div>
+<div class="fg"><b><span data-c="200000">200 000</span>+</b><span>Clients en France et en Europe, 4,6/5 sur plus de 5 000 avis Trustpilot, ~1 700 pharmacies.</span></div>
+</div>
+<p class="lead" style="margin:56px 0 0;color:#F6F2EC;font-size:22px">Ta parole vend déjà : elle a divisé le coût d’un client par 2,5. Il faut maintenant l’organiser, la protéger et la démultiplier par des voix de confiance.</p>
+</div></section>
+
+<style>
+.obj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px}
+.ob{border-radius:22px;padding:clamp(24px,3vw,40px)}.ob.a{background:var(--saf);color:#1E1C1A}.ob.b{background:var(--card);border:1px solid var(--line)}
+.ob h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:34px;font-weight:600;line-height:1.05;margin:4px 0 20px}.ob .k{color:inherit}.ob.b .k{color:var(--car)}
+.ob dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:12px 20px;align-items:baseline}.ob dt{font-family:'Cormorant Garamond',Georgia,serif;font-size:34px;font-weight:600;line-height:1;white-space:nowrap}.ob dd{margin:0;font-size:15.5px}.ob.b dd{color:var(--muted)}
+</style>
+<section class="band" id="objectifs"><div class="in">
+<div class="k">Les objectifs</div>
+<h2>Deux horizons, <em>des chiffres à tenir</em></h2>
+<p class="lead">Propositions à caler demain avec la finance. Le plan vise 10 M€ en 2027 ; les 18 M€ se jouent avec l’international, financé par la levée.</p>
+<div class="obj">
+<div class="ob a"><div class="k">Sprint · d’ici le 20 décembre</div><h3>Passer le cap de la trésorerie</h3><dl>
+<dt>250 k€</dt><dd>levés sur Crowdcube (70 k€ aujourd’hui), soit environ 500 investisseurs au ticket de 500 €</dd>
+<dt>3 000</dt><dd>commandes de l’offre dédiée aux soutiens d’ici le 24 décembre</dd>
+<dt>&lt; 20 €</dt><dd>de coût d’acquisition client : on part de 22 € et on le fait encore baisser grâce aux trusted ads et à la base clients</dd>
+<dt>0</dt><dd>bad buzz non maîtrisé</dd></dl></div>
+<div class="ob b"><div class="k">Horizon · mai 2027</div><h3>Devenir la marque qu’on soutient</h3><dl>
+<dt>2 M€</dt><dd>levés : 1 M€ sécurisés d’abord, puis un family office</dd>
+<dt>830 k€</dt><dd>de CA par mois, le rythme des 10 M€ en 2027</dd>
+<dt>3 + 1</dt><dd>prises de parole nationales et une tribune collective</dd>
+<dt>10 000</dt><dd>soutiens inscrits dans la communauté Naali</dd></dl></div>
+</div>
+</div></section>
+
+<style>
+.pil{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0;border-top:2px solid var(--ink);margin-bottom:56px}
+.pil>div{padding:28px 28px 28px 0;border-bottom:1px solid var(--line)}.pil .big{font-family:'Cormorant Garamond',Georgia,serif;font-size:42px;font-weight:600;font-style:italic;line-height:1;color:var(--car);margin-bottom:10px}.pil p{color:var(--muted);font-size:15.5px;margin:0}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}.rl{border-radius:20px;padding:28px}.rl.no{background:var(--night);color:#F6F2EC}.rl.yes{background:var(--saf);color:#1E1C1A}.rl.via{background:var(--card);border:1px solid var(--line)}
+.rl h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-weight:600;margin-bottom:12px}.rl ul{margin:0;padding-left:20px;font-size:15.5px}.rl li{margin-bottom:7px}.rl.no li{color:#CFC7BC}.rl.via li{color:var(--muted)}
+.pivot{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(30px,3.6vw,46px);font-weight:500;font-style:italic;line-height:1.1;max-width:30ch;margin:0 0 8px}
+</style>
+<section class="band sand" id="recit"><div class="in">
+<div class="k">Le récit</div>
+<h2>La marque du peuple, <em>qui se bat pour la santé mentale des familles</em></h2>
+<p class="lead">Un seul récit, raconté par Nadir et démultiplié par ceux qui le soutiennent. Chaque prise de parole, sur chaque levier, prouve au moins un des trois piliers.</p>
+<div class="pil">
+<div><div class="big">Le mérite</div><h3>Partis de zéro, à Lyon</h3><p>De 300 k€ à 13 M€ en trois ans, 45 emplois en 2025, 60 % de femmes. L’ascenseur social qui marche.</p></div>
+<div><div class="big">La preuve</div><h3>Une science, pas une promesse</h3><p>Extraction du safran en interne, brevet en cours, Dr Estelle Enaud à la R&amp;D, Meilleur Produit Pharma 2027, allégations auditées.</p></div>
+<div><div class="big">Le peuple</div><h3>Ceux qui nous tiennent debout</h3><p>200 000 clients, 77 amis actionnaires, 3 000 messages, 1 700 pharmacies. Naali Act : plus on vend, plus on agit.</p></div>
+</div>
+<p class="pivot">« On ne demande pas qu’on nous plaigne. On demande qu’on nous laisse travailler. »</p>
+<p style="color:var(--muted);font-size:15px;margin-bottom:56px">Phrase pivot proposée, à tester avec toi.</p>
+<div class="rules">
+<div class="rl no"><h3>On ne dit jamais</h3><ul><li>Religion, islam, complot, racisme, Afghanistan</li><li>Le mot « victime » : on raconte pour les autres</li><li>Le nom d’une administration, d’un journaliste, d’un concurrent ou d’une partie adverse</li><li>Le détail d’une procédure en cours</li><li>Une allégation santé non validée, une promesse de rendement</li></ul></div>
+<div class="rl yes"><h3>On dit toujours</h3><ul><li>L’ennemi commun : la complexité administrative</li><li>La méritocratie : partis de zéro, à Lyon</li><li>« Nous travaillons directement avec les agriculteurs »</li><li>Des chiffres vérifiés, identiques partout</li><li>« Moi, je suis un bleu-blanc-rouge »</li></ul></div>
+<div class="rl via"><h3>Toujours dans le circuit</h3><ul><li>Validation : les 2 associés, Rose, Abdelrahman</li><li>Tout contenu sur la levée validé par Crowdcube, avec la mention des risques</li><li>Toute allégation relue par le juriste</li><li>Toute collaboration rémunérée signalée comme telle</li></ul></div>
+</div>
+</div></section>
+
+<style>
+.mos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
+.mo{display:flex;flex-direction:column;gap:10px;background:#26221E;border:1px solid #3A3530;border-radius:18px;padding:22px;color:#F6F2EC;text-decoration:none;transition:transform .2s,border-color .2s}.mo:hover,.mo:focus-visible{transform:translateY(-3px);border-color:var(--saf);outline:none}
+.mo svg{width:38px;height:38px;stroke:var(--saf);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.mo b{font-family:'Cormorant Garamond',Georgia,serif;font-size:27px;font-weight:600;line-height:1.05}.mo span{font-size:15px;color:#CFC7BC}.mo .m{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}.mo .m i{font-style:normal;font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;background:#3A3530;color:#F6F2EC}
+.mat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px;margin-top:64px;position:relative}
+.qd{padding:24px;min-height:200px}.qd h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;font-weight:600;margin-bottom:4px}.qd .s{font-size:13.5px;opacity:.8;margin-bottom:12px}.qd ul{margin:0;padding-left:18px;font-size:15px}.qd li{margin-bottom:5px}
+.q1{background:var(--saf);color:#1E1C1A;border-radius:18px 4px 4px 4px}.q2{background:#3A2D22;color:#F6F2EC;border-radius:4px 18px 4px 4px}.q3{background:#2A2622;color:#E8E1D8;border-radius:4px 4px 4px 18px}.q4{background:#221F1C;color:#A79E93;border-radius:4px 4px 18px 4px}
+.ax{display:flex;justify-content:space-between;font-size:13px;color:#A79E93;margin-top:10px}
+@media(max-width:640px){.mat{grid-template-columns:1fr}.qd{min-height:0}}
+</style>
+<section class="band dark" id="dispositif"><div class="in">
+<div class="k">Le dispositif</div>
+<h2>Neuf leviers, <em>trois moteurs</em></h2>
+<p class="lead">Moteur « Image » : que Naali évoque la preuve et le courage. Moteur « Levée » : que les soutiens deviennent actionnaires. Moteur « Ventes » : que chaque partage finisse en commande. Chaque levier sert au moins un moteur.</p>
+<div class="mos">
+<a class="mo" href="#storytelling"><svg viewBox="0 0 24 24"><path d="M3 5c3-1 6-1 9 1 3-2 6-2 9-1v14c-3-1-6-1-9 1-3-2-6-2-9-1z"/><path d="M12 6v14"/></svg><b>Storytelling</b><span>Un récit en épisodes, des galères qui finissent toujours sur une relève.</span><span class="m"><i>Image</i><i>Levée</i><i>Ventes</i></span></a>
+<a class="mo" href="#dirigeant"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg><b>Prise de parole des dirigeants</b><span>LinkedIn de Nadir et Abder comme premier média de Naali.</span><span class="m"><i>Image</i><i>Levée</i></span></a>
+<a class="mo" href="#influence"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 19c0-3.3 2.7-6 6-6s6 2.7 6 6M14 14.5c.9-.4 1.9-.5 3-.5 2.5 0 4 1.8 4 4.5"/></svg><b>Influence</b><span>Quatre cercles de voix, des personnalités aux clients ambassadeurs.</span><span class="m"><i>Image</i><i>Ventes</i></span></a>
+<a class="mo" href="#rp"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"/></svg><b>RP et podcasts</b><span>Contourner les refus : angles collectifs, presse régionale, podcasts longs.</span><span class="m"><i>Image</i><i>Levée</i></span></a>
+<a class="mo" href="#ads"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8.5-7 10-4-1.5-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><b>Trusted social ads</b><span>Des publicités diffusées depuis les comptes de gens de confiance.</span><span class="m"><i>Ventes</i><i>Levée</i></span></a>
+<a class="mo" href="#social"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10 18.5h4"/><circle cx="12" cy="10" r="3"/></svg><b>Social media et e-réputation</b><span>Une présence chaleureuse, une veille quotidienne, un protocole de crise.</span><span class="m"><i>Image</i></span></a>
+<a class="mo" href="#crm"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><b>CRM : email et SMS</b><span>La base de 200 000 clients, premier vivier d’acheteurs et d’investisseurs.</span><span class="m"><i>Ventes</i><i>Levée</i></span></a>
+<a class="mo" href="#pharma"><svg viewBox="0 0 24 24"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg><b>Pharmacies</b><span>Réactiver les 1 700 officines comme alliées et comme voix locales.</span><span class="m"><i>Ventes</i><i>Image</i></span></a>
+<a class="mo" href="#communaute"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><b>Communauté, événements et partenaires</b><span>Le Club des soutiens, des portes ouvertes, des institutions alliées.</span><span class="m"><i>Levée</i><i>Image</i></span></a>
+</div>
+
+<div class="mat" role="table" aria-label="Priorisation des actions selon l’impact sur la trésorerie et le délai">
+<div class="qd q1" role="row"><h3>On lance cette semaine</h3><p class="s">Impact fort · rapide</p><ul><li>Trusted ads depuis les comptes de clients et de Nadir</li><li>Séquence email et SMS à la base clients</li><li>Offre dédiée aux soutiens</li><li>LinkedIn de Nadir, 3 posts par semaine</li><li>Lives Q&amp;A investisseurs</li></ul></div>
+<div class="qd q2" role="row"><h3>On prépare dès maintenant</h3><p class="s">Impact fort · plus long</p><ul><li>Tribune collective de dirigeants</li><li>Créateurs entrepreneuriat et bien-être</li><li>Podcasts longs format</li><li>Family office et data room</li></ul></div>
+<div class="qd q3" role="row"><h3>Gains rapides</h3><p class="s">Impact moyen · rapide</p><ul><li>Kit de parole et media training</li><li>Mail aux 1 700 pharmacies</li><li>Programme ambassadeurs parmi les 3 000 commentaires</li><li>Veille et protocole de crise</li></ul></div>
+<div class="qd q4" role="row"><h3>Plus tard</h3><p class="s">Impact différé</p><ul><li>Presse nationale grand public</li><li>Portes ouvertes du laboratoire</li><li>Campagnes New York et Dubaï</li></ul></div>
+</div>
+<div class="ax"><span>← Rapide à lancer</span><span>Plus long à lancer →</span></div>
+</div></section>
+
+<style>
+.lev{padding:clamp(56px,7vw,104px) max(5vw,16px);border-bottom:1px solid var(--line)}.lev:nth-of-type(even){background:var(--sand)}
+.lev .in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px)}
+.lev .side h2{font-size:clamp(38px,4.4vw,58px)}.lev .prom{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:24px;line-height:1.2;color:var(--muted);margin-bottom:22px}
+.lev .side p{color:var(--muted);font-size:16px}.chips{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0}.chip{font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--saf);color:#1E1C1A}.chip.o{background:transparent;border:1px solid var(--line);color:var(--muted);font-weight:500}
+.acts{list-style:none;margin:0;padding:0;counter-reset:a;border-top:2px solid var(--ink)}.acts li{counter-increment:a;display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 12px;padding:16px 0;border-bottom:1px solid var(--line)}.acts li::before{content:counter(a);font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;font-weight:600;line-height:1;color:var(--car);grid-row:span 2}.acts b{font-weight:600}.acts span{color:var(--muted);font-size:15.5px}
+.ex{margin-top:22px;border-radius:18px;padding:22px 24px;background:var(--night);color:#E8E1D8}.ex .k{color:var(--saf);margin-bottom:8px}.ex p{margin:0;font-size:15.5px}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:10px;margin-top:16px}.kp div{border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:14px;color:var(--muted)}.kp b{display:block;color:var(--ink);font-size:15px}
+.warn{margin-top:14px;font-size:14.5px;color:var(--muted);border-left:3px solid var(--car);padding-left:12px}
+@media(max-width:860px){.lev .in{grid-template-columns:1fr}}
+</style>
+
+<section class="lev" id="storytelling"><div class="in">
+<div class="side"><div class="k">Levier · Storytelling</div><h2>Un récit en <em>épisodes</em></h2><p class="prom">Chaque galère se termine par une relève. On ne finit jamais sur la difficulté.</p>
+<p>Traite : être pris pour un criminel, la marque associée aux difficultés, des investisseurs qui ne comprennent pas pourquoi investir.</p>
+<div class="chips"><span class="chip">Image</span><span class="chip">Levée</span><span class="chip">Ventes</span><span class="chip o">Dès le 12 décembre</span></div></div>
+<div><ol class="acts">
+<li><b>Une plateforme narrative unique</b><span>Le mérite, la preuve, le peuple. Un pitch de 30 secondes, 2 minutes et 10 minutes, identique pour tous les porte-paroles.</span></li>
+<li><b>Un film manifeste</b><span>Une pièce maîtresse de 2 à 5 minutes qui donne envie de rejoindre l’aventure. Exemple plus bas : le film de Nadir en 2046.</span></li>
+<li><b>Une série « Les batailles »</b><span>Des épisodes de 30 à 45 secondes : la banque, fabriquer, le désert des pharmacies, la télé, la paperasse, ceux qui sont restés.</span></li>
+<li><b>Le calendrier de l’Avent des galères</b><span>Ton idée : 13 portes, de l’humour, et à chaque fois un merci à ceux qui ont aidé.</span></li>
+<li><b>Les visages de Naali</b><span>Portraits de collaboratrices (60 % de femmes), de Dr Estelle Enaud, d’agriculteurs partenaires, de pharmaciens. Toujours sur la base du volontariat.</span></li>
+<li><b>Les coulisses de la preuve</b><span>Carrousels et vidéos sur l’extraction du safran, l’audit réglementaire, la qualité. La preuve remplace la défense.</span></li>
+</ol>
+<div class="kp"><div><b>Taux de complétion</b>des vidéos</div><div><b>Partages</b>par épisode</div><div><b>Visites</b>de la page Crowdcube</div></div></div>
+</div></section>
+
+<section class="lev" id="dirigeant"><div class="in">
+<div class="side"><div class="k">Levier · Prise de parole des dirigeants</div><h2>LinkedIn, <em>premier média</em> de Naali</h2><p class="prom">Quand les médias ferment la porte, le dirigeant devient le média.</p>
+<p>Traite : l’accès aux médias refusé, les investisseurs à convaincre, le codir « 4 amis d’enfance ».</p>
+<div class="chips"><span class="chip">Image</span><span class="chip">Levée</span><span class="chip o">Dès le 11 décembre</span></div></div>
+<div><ol class="acts">
+<li><b>Nadir : 3 posts par semaine</b><span>L’histoire, la méritocratie, l’humour. Formats texte, vidéo face caméra, carrousels.</span></li>
+<li><b>Abder : 2 posts par semaine</b><span>Les chiffres, les opérations, l’équipe. Le pendant rassurant pour les investisseurs.</span></li>
+<li><b>Dr Estelle Enaud en voix d’experte</b><span>Une prise de parole mensuelle sur la science du safran. Elle désamorce le « poudre de perlimpinpin » sans jamais le citer.</span></li>
+<li><b>Un live Q&amp;A chaque semaine</b><span>« Posez-nous toutes vos questions sur la levée. » Réponses préparées, cadre Crowdcube respecté.</span></li>
+<li><b>Une newsletter LinkedIn</b><span>« Le journal d’un entrepreneur français », tous les 15 jours, pour fidéliser les entrepreneurs et les épargnants.</span></li>
+</ol>
+<div class="ex"><div class="k">Concrètement</div><p>L’agence écrit, Nadir relit en 30 minutes par jour. Les commentaires sont triés chaque matin : ceux qui méritent une réponse de Nadir lui remontent, les autres sont traités par l’agence.</p></div></div>
+</div></section>
+
+<section class="lev" id="influence"><div class="in">
+<div class="side"><div class="k">Levier · Influence</div><h2>Quatre cercles <em>de voix</em></h2><p class="prom">Ce que Naali ne peut pas dire de lui-même, d’autres peuvent le dire pour lui.</p>
+<p>Traite : la peur d’être seul face au soupçon, la levée trop communautaire, le besoin de visibilité sans médias.</p>
+<div class="chips"><span class="chip">Image</span><span class="chip">Ventes</span><span class="chip o">Cercle 4 dès décembre, créateurs en janvier</span></div></div>
+<div><ol class="acts">
+<li><b>Cercle 1 · Les voix qui pèsent</b><span>Jean-Michel Aulas (avec un cadre clair), entrepreneurs reconnus, French Tech Rhône-Alpes. Kelly Massol, Jean-Michel Karam, Mouloud Achour, Hélène Sy : à qualifier une par une, selon le risque d’image et la cible touchée.</span></li>
+<li><b>Cercle 2 · Les créateurs entrepreneuriat</b><span>Des comptes business LinkedIn et Instagram qui racontent l’histoire ou interviewent Nadir. Cible : entrepreneurs et épargnants, donc futurs investisseurs.</span></li>
+<li><b>Cercle 3 · Les créateurs bien-être et parentalité</b><span>Routines, sommeil, stress du quotidien : des créateurs qui utilisent vraiment les produits. Sélection sur leur sérieux, sans allégation santé.</span></li>
+<li><b>Cercle 4 · Les clients ambassadeurs</b><span>Parmi les 3 000 commentaires et les 200 000 clients : un programme ambassadeurs avec code personnel, contenus authentiques et réutilisables en publicité.</span></li>
+</ol>
+<p class="warn">La promotion rémunérée de la levée par des influenceurs est très encadrée (loi du 9 juin 2023 sur l’influence commerciale, règles de l’AMF). L’influence porte sur l’histoire et les produits ; la levée reste portée par Naali et Crowdcube. Chaque contrat est relu par l’avocat et chaque collaboration est signalée.</p></div>
+</div></section>
+
+<section class="lev" id="rp"><div class="in">
+<div class="side"><div class="k">Levier · RP et podcasts</div><h2>Contourner <em>les refus</em></h2><p class="prom">Un journal refuse un fondateur. Il refuse plus rarement un sujet de société, un collectif ou une région.</p>
+<p>Traite : « tout le monde refuse », l’agence précédente restée sur le produit, l’absence de récit prouvé.</p>
+<div class="chips"><span class="chip">Image</span><span class="chip">Levée</span><span class="chip o">Kit en décembre, médias de janvier à mai</span></div></div>
+<div><ol class="acts">
+<li><b>Cinq angles, pas un communiqué</b><span>Partis de zéro à Lyon · Les PME face à la complexité administrative · Le safran, une science française · Quand les clients deviennent actionnaires · Une entreprise à 60 % de femmes.</span></li>
+<li><b>La presse régionale d’abord</b><span>Presse lyonnaise et Auvergne-Rhône-Alpes : un premier article solide, chiffré, qui sert ensuite de référence pour les médias nationaux.</span></li>
+<li><b>Une tribune collective</b><span>Signée par des dirigeants de PME avec le syndicat patronal qui a porté ton courrier : Naali y est un cas parmi d’autres. C’est l’angle qui contourne le mieux les refus.</span></li>
+<li><b>Les podcasts longs</b><span>Entrepreneuriat, épargne, parcours inspirants. Le format long laisse le temps de raconter sans être coupé. Liste de cibles à qualifier ensemble.</span></li>
+<li><b>Trois porte-paroles, trois rôles</b><span>Nadir l’histoire, Abder les chiffres, Dr Estelle Enaud la science. Kit presse, 2 h de media training, réponses aux 10 questions pièges.</span></li>
+<li><b>La presse spécialisée</b><span>Presse officinale et économique : la conformité refaite à neuf, le brevet, le réseau des pharmacies.</span></li>
+</ol>
+<div class="kp"><div><b>Retombées</b>par mois</div><div><b>Tonalité</b>positive, neutre, négative</div><div><b>Trafic</b>issu des articles</div></div></div>
+</div></section>
+
+<section class="lev" id="ads"><div class="in">
+<div class="side"><div class="k">Levier · Trusted social ads</div><h2>La publicité <em>par la confiance</em></h2><p class="prom">Une publicité qui vient d’un pharmacien, d’une cliente ou de Nadir lui-même convainc plus qu’une publicité de marque.</p>
+<p>Le principe : diffuser des publicités depuis le compte d’une personne de confiance, avec son accord. Meta (publicités partenaires), TikTok (Spark Ads), LinkedIn (Thought Leader Ads).</p>
+<div class="chips"><span class="chip">Ventes</span><span class="chip">Levée</span><span class="chip o">Dès le 14 décembre</span></div></div>
+<div><ol class="acts">
+<li><b>Les posts de Nadir sponsorisés sur LinkedIn</b><span>Ciblage entrepreneurs, cadres et épargnants, région lyonnaise d’abord. Le moteur le plus direct vers Crowdcube, avec la mention des risques.</span></li>
+<li><b>Les témoignages clients depuis leurs comptes</b><span>Des clients réels, accord écrit, diffusés sur Instagram et Facebook vers des profils similaires. Le moteur vers l’offre dédiée aux soutiens.</span></li>
+<li><b>Les pharmaciens partenaires en local</b><span>Une vidéo de pharmacien diffusée dans un rayon de quelques kilomètres autour de son officine. Elle ramène les clients en pharmacie.</span></li>
+<li><b>Le reciblage des personnes qui ont vu la vidéo</b><span>Ceux qui ont regardé la vidéo de 3 minutes ou le film manifeste reçoivent l’étape suivante : acheter ou investir.</span></li>
+<li><b>Des règles de pilotage strictes</b><span>5 à 8 créations testées, arrêt après 48 h sous le seuil, accélération de ce qui passe sous 22 €, avec un objectif sous 20 €. Budget plafonné chaque jour.</span></li>
+</ol>
+<p class="warn">Mention « collaboration commerciale » quand le relais est rémunéré, aucune allégation santé, et tout contenu sur la levée validé par Crowdcube.</p></div>
+</div></section>
+
+<section class="lev" id="social"><div class="in">
+<div class="side"><div class="k">Levier · Social media et e-réputation</div><h2>Chaleureux devant, <em>vigilant derrière</em></h2><p class="prom">On parle à la communauté, on ne débat jamais avec les trolls.</p>
+<p>Traite : la peur de la fachosphère et du procès d’intention, l’équipe social media partie, les accusations de « charlatans ».</p>
+<div class="chips"><span class="chip">Image</span><span class="chip o">Dès lundi</span></div></div>
+<div><ol class="acts">
+<li><b>Instagram et TikTok</b><span>Produits, coulisses, communauté, épisodes du récit. Un ton chaleureux et drôle.</span></li>
+<li><b>X en diffusion seulement</b><span>On publie, on ne répond pas. Les débats se jouent sur LinkedIn et dans les médias, pas sur X.</span></li>
+<li><b>Une veille quotidienne</b><span>Mentions de Naali, de Nadir et des mots sensibles. Un point chaque matin, un outil de veille sur le micro-budget.</span></li>
+<li><b>Un protocole de crise en trois niveaux</b><span>Ignorer · répondre une fois avec la réponse validée · faire parler un tiers. Qui décide, en combien de temps, avec quels mots.</span></li>
+<li><b>Les avis clients</b><span>Inviter les clients récents à laisser un avis sincère sur Trustpilot, quelle que soit la note. Le 4,6/5 devient un rempart.</span></li>
+</ol></div>
+</div></section>
+
+<section class="lev" id="crm"><div class="in">
+<div class="side"><div class="k">Levier · CRM : email et SMS</div><h2>200 000 clients, <em>premier vivier</em></h2><p class="prom">Les gens qui investissent aujourd’hui sont déjà des clients. On commence par eux.</p>
+<p>Traite : la trésorerie, des ventes en baisse, une levée qui manque d’investisseurs.</p>
+<div class="chips"><span class="chip">Ventes</span><span class="chip">Levée</span><span class="chip o">Dès le 13 décembre</span></div></div>
+<div><ol class="acts">
+<li><b>Email 1 · L’histoire</b><span>Une lettre de Nadir, sincère et courte, et deux façons d’aider : acheter ou investir.</span></li>
+<li><b>Email 2 · Ce que change ta participation</b><span>Pédagogie de l’investissement participatif, risques compris, et l’offre dédiée aux soutiens.</span></li>
+<li><b>Email 3 et SMS · La dernière ligne droite</b><span>Le palier atteint, le merci, le dernier appel avant le 20 décembre.</span></li>
+<li><b>Les abonnés en priorité</b><span>Les clients fidèles et abonnés reçoivent l’information en premier : ce sont les investisseurs les plus probables.</span></li>
+<li><b>Après chaque achat</b><span>Une invitation à partager l’histoire et un lien de parrainage.</span></li>
+</ol>
+<div class="kp"><div><b>Taux d’ouverture</b>et de clic</div><div><b>CA</b>par envoi</div><div><b>Investisseurs</b>issus de l’email</div></div></div>
+</div></section>
+
+<section class="lev" id="pharma"><div class="in">
+<div class="side"><div class="k">Levier · Pharmacies</div><h2>1 700 officines, <em>1 700 voix locales</em></h2><p class="prom">Le pharmacien est la personne de confiance par excellence. Il doit entendre l’histoire de Naali par Naali.</p>
+<p>Traite : la baisse des ventes, l’image abîmée par l’article, le besoin de preuves de sérieux.</p>
+<div class="chips"><span class="chip">Ventes</span><span class="chip">Image</span><span class="chip o">Décembre à février</span></div></div>
+<div><ol class="acts">
+<li><b>Un courrier des fondateurs</b><span>À tout le réseau : la conformité refaite à neuf, l’audit réglementaire, le brevet, la suite.</span></li>
+<li><b>Un remerciement aux premières officines</b><span>Les quelque 100 pharmacies qui ont dit oui en 2022 : un geste, un mot, une mise en avant.</span></li>
+<li><b>Un kit comptoir</b><span>Supports « fabriqué à Lyon », offre de fin d’année, argumentaire sans allégation.</span></li>
+<li><b>Une formation flash</b><span>20 minutes en visio avec Dr Estelle Enaud pour les équipes officinales.</span></li>
+<li><b>Des pharmaciens ambassadeurs</b><span>Les plus engagés deviennent la voix des trusted ads en local.</span></li>
+</ol></div>
+</div></section>
+
+<section class="lev" id="communaute"><div class="in">
+<div class="side"><div class="k">Levier · Communauté, événements et partenaires</div><h2>Transformer le soutien <em>en appartenance</em></h2><p class="prom">3 000 personnes ont écrit. Il faut leur donner une place.</p>
+<p>Traite : des soutiens qui ne savent pas comment aider, une levée qui manque de preuve sociale, l’isolement face à l’administration.</p>
+<div class="chips"><span class="chip">Levée</span><span class="chip">Image</span><span class="chip o">De janvier à mai</span></div></div>
+<div><ol class="acts">
+<li><b>Le Club des soutiens</b><span>Une liste d’inscription, des nouvelles en avant-première, un objectif de 10 000 membres en mai.</span></li>
+<li><b>Le mur des soutiens</b><span>Une page qui remercie nommément (avec accord) investisseurs, clients et pharmaciens. La preuve sociale grandit chaque jour.</span></li>
+<li><b>Les portes ouvertes du laboratoire</b><span>Voir l’extraction du safran à Lyon. La meilleure réponse au soupçon, en images.</span></li>
+<li><b>Une soirée investisseurs à Lyon</b><span>Pour les investisseurs Crowdcube, le family office et les entrepreneurs qui soutiennent.</span></li>
+<li><b>Les partenaires institutionnels</b><span>French Tech Rhône-Alpes, syndicat patronal, Synadiet, et le concours à impact de 150 k€ en fonds propres.</span></li>
+</ol></div>
+</div></section>
+
+<style>
+.film{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}@media(max-width:860px){.film{grid-template-columns:1fr}}
+.player{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start;margin:8px 0 56px}.phone{border-radius:34px;padding:10px;background:#0E0D0B;box-shadow:0 30px 80px rgba(0,0,0,.5),0 0 0 1px #3A3530;position:relative}.phone video{display:block;width:100%;aspect-ratio:480/848;border-radius:26px;background:#000;object-fit:cover}
+.chap{display:grid;gap:6px;margin-top:16px}.chap button{display:grid;grid-template-columns:58px minmax(0,1fr);align-items:center;text-align:left;font:inherit;font-size:15.5px;min-height:46px;padding:8px 14px;border-radius:14px;border:1px solid #3A3530;background:#26221E;color:#E8E1D8;cursor:pointer;transition:background .2s,border-color .2s,transform .2s}.chap button b{color:var(--saf);font-weight:600;font-variant-numeric:tabular-nums}.chap button:hover,.chap button:focus-visible{border-color:var(--saf);outline:none;transform:translateX(4px)}.chap button.on{background:var(--saf);color:#1E1C1A;border-color:var(--saf)}.chap button.on b{color:#1E1C1A}
+@media(max-width:760px){.player{grid-template-columns:1fr}.phone{max-width:340px;margin:0 auto}}
+.beats{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 28px}.beats span{font-size:14px;padding:6px 12px;border-radius:999px;background:#2A2622;border:1px solid #3A3530;color:#E8E1D8}.beats span b{color:var(--saf);font-weight:600;margin-right:6px}
+.dark ul.l{color:#CFC7BC;padding-left:20px;font-size:16px}.dark ul.l li{margin-bottom:8px}.dark ul.l b{color:#F6F2EC}
+.risk td{border-color:#3A3530;color:#E8E1D8}.risk th{color:var(--saf);border-color:#F6F2EC}.risk td:first-child{white-space:nowrap;color:var(--saf);font-weight:600}.risk td:nth-child(3){color:#CFC7BC}
+</style>
+<section class="band dark" id="exemple"><div class="in">
+<div class="k">Un exemple de ce qu’on peut faire</div>
+<h2>Le film manifeste : <em>Nadir, en 2046</em></h2>
+<p class="lead">Ce film de 4 min 50 n’est qu’une illustration du storytelling possible, pas le cœur du plan. Il montre la mécanique : le futur Nadir raconte aux jeunes fondateurs leurs batailles dans un salon couvert de médailles, gravées « pour avoir cru en nous » au nom de ceux qui les ont soutenus.</p>
+<div class="player">
+<div class="phone"><video id="film" controls playsinline preload="metadata" poster="poster.jpg"><source src="film.mp4" type="video/mp4" onerror="this.closest('.player').style.display='none'">Ton navigateur ne lit pas cette vidéo.</video></div>
+<div><h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;color:#F6F2EC;margin-bottom:6px">Regarder le film, chapitre par chapitre</h3><p style="color:#CFC7BC;font-size:15.5px">Clique sur un chapitre pour y aller directement.</p>
+<div class="chap" id="chap"></div></div>
+</div>
+<div class="film">
+<div><h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;color:#F6F2EC">Ce qu’on en retient</h3>
+<ul class="l"><li><b>Le mentor, c’est le futur soi.</b> Nadir à 55 ans dit « on y arrive » sans jamais se poser en victime.</li><li><b>Les chiffres sont des preuves.</b> 4 200 km, 40 pharmacies par jour : du mérite, mesurable.</li><li><b>Le spectateur entre dans l’histoire.</b> Le jury, ce sont les clients : l’appel à investir devient une suite logique.</li><li><b>L’humour désamorce.</b> « Et en moins chevelus » : on sourit avant d’être ému.</li></ul></div>
+<div><h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;color:#F6F2EC">D’autres films possibles</h3>
+<ul class="l"><li><b>« Une journée chez Naali »</b> : du champ de safran au comptoir de la pharmacie.</li><li><b>« Ce que vous nous avez écrit »</b> : les 3 000 messages lus par l’équipe.</li><li><b>« Les gens qui ont dit oui »</b> : la première pharmacie, le premier investisseur, la première salariée.</li></ul></div>
+</div>
+<h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;color:#F6F2EC;margin:48px 0 6px">Si on le diffuse : ce qu’il faut sécuriser</h3>
+<p style="color:#CFC7BC;font-size:16px;margin-bottom:16px">Plusieurs passages croisent les lignes rouges du premier rendez-vous. À faire valider par l’avocat et les associés avant toute diffusion payante.</p>
+<div class="scroll"><table class="stack risk"><thead><tr><th>Moment</th><th>Ce qu’on entend ou voit</th><th>Le risque</th><th>Ajustement proposé</th></tr></thead><tbody>
+<tr><td>0:52 · 3:32</td><td>« le mot Afghanistan », « une jeune fille afghane »</td><td>Sujet que tu as toi-même classé en ligne rouge</td><td>« les familles d’agriculteurs avec qui nous travaillons directement »</td></tr>
+<tr><td>1:42 · 2:44</td><td>« l’ennemi… bien pire que les impôts », soldats en uniforme</td><td>L’administration incarnée en armée ennemie</td><td>Une avalanche de papiers et de courriers : garder le ton, retirer l’ennemi</td></tr>
+<tr><td>2:52</td><td>« Des convocations, à nos noms », heures d’audition</td><td>Procédure pénale toujours en cours</td><td>Seulement si l’avocat valide le mot à mot</td></tr>
+<tr><td>2:56</td><td>« 1 million € saisi sur le compte »</td><td>Tes notes parlent de 965 000 € bloqués 30 jours</td><td>« Près d’un million bloqué pendant un mois »</td></tr>
+<tr><td>2:30 · 4:34 · 4:36</td><td>+60 emplois, 250 000 clients, 1 800 pharmacies</td><td>Le teaser dit 45 salariés, 200 000+ clients, ~1 700 pharmacies</td><td>Une seule source de chiffres partout</td></tr>
+<tr><td>3:10 · 3:22</td><td>« bien-être mental », « un produit pour leurs enfants »</td><td>Allégation santé implicite, renvoi au produit retiré</td><td>« accompagné le quotidien de… », relecture du juriste</td></tr>
+<tr><td>4:44</td><td>« Ce n’est pas un don : vous devenez actionnaire »</td><td>Offre de titres sans mention des risques</td><td>Carton final : risque de perte en capital et d’illiquidité</td></tr>
+</tbody></table></div>
+</div></section>
+
+<style>
+.cal{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,215px),1fr))}.day{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}.day .n{font-family:'Cormorant Garamond',Georgia,serif;font-size:48px;font-weight:600;line-height:.9;color:var(--car)}.day .w{font-size:13px;color:var(--muted);margin-left:8px}.day h3{font-size:16.5px;margin:10px 0 6px}.day p{font-size:14.5px;color:var(--muted);margin:0}.day p b{color:var(--ink);font-weight:600}.day .ch{display:inline-block;margin-top:10px;font-size:12px;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.day.key{background:var(--saf);border-color:var(--saf)}.day.key .n,.day.key p,.day.key .w,.day.key p b,.day.key h3{color:#1E1C1A}.day.key .ch{border-color:#1E1C1A55;color:#1E1C1A}
+</style>
+<section class="band sand" id="avent"><div class="in">
+<div class="k">Le calendrier de l’Avent des galères</div>
+<h2>Du 12 au 24 décembre, <em>une galère, un merci</em></h2>
+<p class="lead">Ton idée, structurée pour rassurer les investisseurs : chaque galère racontée avec humour se termine par un merci à ceux qui ont aidé. Déclinée en post LinkedIn, story, épisode court et trusted ad.</p>
+<div class="cal" id="cal"></div>
+<p style="font-size:14.5px;color:var(--muted);margin-top:16px">Les jours qui touchent à la fiscalité ou aux procédures passent par l’avocat avant publication.</p>
+</div></section>
+
+<style>
+.days{border-top:2px solid var(--ink)}.row{display:grid;grid-template-columns:170px minmax(0,1fr);gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}.row .d{font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;font-weight:600;color:var(--car);white-space:nowrap;line-height:1.1}.row ul{margin:0;padding-left:18px;font-size:15.5px}.row li{margin-bottom:3px}.row li i{font-style:normal;font-size:12px;font-weight:600;padding:1px 8px;border-radius:999px;background:var(--sand);color:var(--muted);margin-right:6px;white-space:nowrap}
+@media(max-width:600px){.row{grid-template-columns:1fr;gap:4px}}
+</style>
+<section class="band" id="sprint"><div class="in">
+<div class="k">Le sprint J-9</div>
+<h2>Du 11 au 20 décembre, <em>jour par jour</em></h2>
+<p class="lead">Ton temps, une journée et demie par semaine au maximum, est concentré sur les tournages groupés, les lives et les relectures. L’agence porte le reste.</p>
+<div class="days" id="days"></div>
+</div></section>
+
+<style>
+.gantt{border-top:2px solid var(--ink)}.gh,.gr{display:grid;grid-template-columns:220px minmax(0,1fr);align-items:center}.gh{padding:10px 0;font-size:13px;color:var(--muted)}.gh .m{display:grid;grid-template-columns:repeat(6,1fr)}.gh .m span{border-left:1px solid var(--line);padding-left:8px}
+.gr{padding:9px 0;border-bottom:1px solid var(--line)}.gr .n{font-size:15px;font-weight:600;padding-right:12px}.track{position:relative;height:30px;background:repeating-linear-gradient(90deg,transparent 0 calc(100%/6 - 1px),var(--line) calc(100%/6 - 1px) calc(100%/6))}
+.js .gr.rv .bar{transform:scaleX(0);transform-origin:0 50%;transition:transform 1s cubic-bezier(.2,.7,.2,1) .2s}.js .gr.rv.vis .bar{transform:none}
+.bar{position:absolute;top:4px;height:22px;border-radius:999px;background:var(--saf);font-size:12px;font-weight:600;color:#1E1C1A;padding:0 10px;display:flex;align-items:center;white-space:nowrap;overflow:hidden}.bar.s{background:var(--car);color:#FFF8F0}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13.5px;color:var(--muted);margin-top:14px}.legend i{display:inline-block;width:22px;height:10px;border-radius:999px;margin-right:6px;vertical-align:middle}
+.phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin-bottom:48px}.ph{border-radius:18px;padding:22px;background:var(--card);border:1px solid var(--line)}.ph.on{background:var(--night);color:#F6F2EC;border-color:var(--night)}.ph .k{margin-bottom:6px}.ph.on .k{color:var(--saf)}.ph b{font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;font-weight:600;display:block;line-height:1.05;margin-bottom:8px}.ph p{font-size:15px;color:var(--muted);margin:0}.ph.on p{color:#CFC7BC}
+@media(max-width:700px){.gh,.gr{grid-template-columns:1fr}.gh>span:first-child{display:none}.gr .n{padding:0 0 4px}}
+</style>
+<section class="band sand" id="route"><div class="in">
+<div class="k">Jusqu’en mai</div>
+<h2>Survivre, assainir, <em>amplifier, convertir</em></h2>
+<p class="lead">Chaque phase finance la suivante. On n’augmente les dépenses que là où la traction est prouvée : ta règle, appliquée à la communication.</p>
+<div class="phases">
+<div class="ph on"><div class="k">Décembre</div><b>Survivre</b><p>Sprint trésorerie : CRM, trusted ads, offre soutiens, LinkedIn, Crowdcube.</p></div>
+<div class="ph"><div class="k">Janvier</div><b>Assainir et prouver</b><p>Synthèse des 3 000 commentaires, presse régionale, clôture de la campagne, équipe com stabilisée.</p></div>
+<div class="ph"><div class="k">Février – mars</div><b>Amplifier</b><p>Tribune collective, podcasts, créateurs, portes ouvertes du laboratoire.</p></div>
+<div class="ph"><div class="k">Avril – mai</div><b>Convertir</b><p>Family office et 2 M€, soirée investisseurs, préparation de New York et Dubaï, Naali Act.</p></div>
+</div>
+<div class="scroll"><div class="gantt" id="gantt" style="min-width:640px"></div></div>
+<div class="legend"><span><i style="background:var(--car)"></i>Temps fort</span><span><i style="background:var(--saf)"></i>Activité continue</span></div>
+</div></section>
+
+<style>
+.bud{display:flex;height:64px;border-radius:16px;overflow:hidden;margin:8px 0 14px}.bud div{display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;padding:0 6px}
+.bl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px 24px;font-size:15px;color:var(--muted);margin-bottom:56px}.bl b{color:var(--ink)}.bl i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;vertical-align:-1px}
+.org{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:56px}.og{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}.og h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;font-weight:600}.og ul{margin:8px 0 0;padding-left:18px;font-size:15.5px;color:var(--muted)}.og li{margin-bottom:5px}
+td.num{text-align:right;white-space:nowrap}
+</style>
+<section class="band" id="pilotage"><div class="in">
+<div class="k">Le pilotage</div>
+<h2>Budget et <em>organisation</em></h2>
+<p class="lead">Répartition indicative du micro-budget dont tu as parlé, à affiner avec la finance. Le gros de l’effort va là où l’argent revient le plus vite.</p>
+<div class="bud" role="img" aria-label="Répartition proposée du budget : trusted ads et publicité 45 %, influence 20 %, contenus 15 %, RP et événements 10 %, outils 10 %">
+<div style="width:45%;background:var(--saf);color:#1E1C1A">45 %</div><div style="width:20%;background:var(--car);color:#FFF8F0">20 %</div><div style="width:15%;background:#5B3A26;color:#FFF8F0">15 %</div><div style="width:10%;background:#A79E93;color:#1E1C1A">10 %</div><div style="width:10%;background:#3A3530;color:#F6F2EC">10 %</div>
+</div>
+<div class="bl"><span><i style="background:var(--saf)"></i><b>Trusted ads et publicité</b> · 45 %</span><span><i style="background:var(--car)"></i><b>Influence</b> · 20 %</span><span><i style="background:#5B3A26"></i><b>Contenus et tournages</b> · 15 %</span><span><i style="background:#A79E93"></i><b>RP et événements</b> · 10 %</span><span><i style="background:#3A3530"></i><b>Outils : veille, CRM</b> · 10 %</span></div>
+
+<div class="org">
+<div class="og"><h3>L’agence reprend dès lundi</h3><ul><li>Community management et social media</li><li>Contenus, tournages, découpage des épisodes</li><li>Relations presse, podcasts, kit de parole</li><li>Influence et trusted ads, veille et crise</li></ul></div>
+<div class="og"><h3>Ton temps, 1,5 jour par semaine</h3><ul><li>Une demi-journée de tournage groupé</li><li>Deux lives Q&amp;A d’une heure</li><li>Deux heures de media training (une fois)</li><li>Relectures en un créneau de 30 min par jour</li></ul></div>
+<div class="og"><h3>Validation en 24 h</h3><ul><li>L’agence rédige</li><li>Les 2 associés valident le fond</li><li>Abdelrahman et l’avocat valident le risque</li><li>Crowdcube valide tout contenu sur l’offre</li></ul></div>
+</div>
+<p style="font-size:15px;color:var(--muted);margin-top:20px">Tu as dit que la santé des associés se dégrade. Ce plan est construit pour réduire ta charge, pas pour l’augmenter.</p>
+</div></section>
+
+<style>
+.end{background:var(--saf);color:#1E1C1A}.end .k{color:#1E1C1A}.end h2 em{color:#8E1F24}
+.dec{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0;border-top:2px solid #1E1C1A}.dec div{padding:22px 22px 22px 0;border-bottom:1px solid #1E1C1A33}.dec b{font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;font-weight:600;display:block;line-height:1.1;margin-bottom:6px}.dec span{font-size:15.5px;color:#3A3225}
+.fin{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(40px,6vw,84px);font-weight:600;font-style:italic;line-height:1;margin:72px 0 24px;max-width:18ch}
+</style>
+<section class="band end" id="demain"><div class="in">
+<div class="k">Ce qu’on décide demain</div>
+<h2>Sept décisions <em>pour lancer lundi</em></h2>
+<p class="lead" style="color:#3A3225">Validation avec la finance et l’avocat, comme convenu.</p>
+<div class="dec">
+<div><b>Les objectifs du sprint</b><span>250 k€ sur Crowdcube et 3 000 commandes de l’offre soutiens : on garde ou on ajuste ?</span></div>
+<div><b>L’offre dédiée aux soutiens</b><span>Le produit, le prix, le code et la date limite de livraison avant Noël.</span></div>
+<div><b>Le budget</b><span>Le montant total et le plafond quotidien des trusted ads tant que le client coûte autour de 22 €.</span></div>
+<div><b>Les premiers relais de confiance</b><span>Quels clients, pharmaciens et entrepreneurs on sollicite cette semaine pour les trusted ads.</span></div>
+<div><b>Les voix à appeler</b><span>Qui contacte Jean-Michel Aulas, la French Tech et le syndicat, et avec quel cadre.</span></div>
+<div><b>Le film manifeste</b><span>On ajuste l’exemple existant ou on en tourne un autre ?</span></div>
+<div><b>Les documents</b><span>L’historique daté, l’analyse des 3 000 commentaires, les noms à mettre en avant, le debrief.</span></div>
+</div>
+<p class="fin">Le meilleur de l’histoire reste à écrire.</p>
+<p style="font-size:14px;color:#3A3225">Document confidentiel préparé par Azetta Agency pour Naali · 11 décembre 2026. Les objectifs et le budget sont des propositions à valider avec la finance. Les pistes juridiques sont à confirmer par l’avocat.</p>
+</div></section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const P=[
+["Survie","Plus de trésorerie, risque de cessation de paiements","Sprint ventes et levée avant le 20 décembre","CRM|Trusted ads"],
+["Survie","CA passé de 13 M€ à 8 M€, des pertes chaque mois","Publicités accélérées tant que le client coûte 22 €, offre dédiée aux soutiens","Trusted ads|Pharmacies"],
+["Survie","500 k€ de TVA toujours dus, 965 k€ bloqués un mois","Raconté comme de la complexité administrative, chiffres validés par l’avocat","Storytelling|RP"],
+["Survie","L’international sans budget (800 k€ pour New York et Dubaï)","France d’abord ; l’international financé par la levée de 2 M€","Communauté"],
+["Honneur","Être pris pour un criminel sans pouvoir parler","Récit de la méritocratie, porté aussi par des tiers de confiance","Storytelling|Influence"],
+["Honneur","Deux ans de « payez et taisez-vous »","On parle de ce qu’on construit, jamais de la procédure en cours","Dirigeants|RP"],
+["Honneur","Le produit phare retiré, une concurrence non sanctionnée","On n’attaque personne : la preuve et des allégations auditées","Storytelling|Pharmacies"],
+["Honneur","Des allégations santé sous surveillance","Chaque mot relu par le juriste, y compris chez les créateurs","Influence|Trusted ads"],
+["Humain","15 départs, des équipes épuisées","Les associer au récit si elles le souhaitent, célébrer ceux qui restent","Storytelling"],
+["Humain","Des associés dont la santé se dégrade","1,5 jour par semaine maximum, l’agence absorbe le reste","Organisation"],
+["Voix","CMO, social media et community manager qui partent","L’agence reprend le relais dès lundi","Social|Organisation"],
+["Voix","Les médias refusent, le contenu payant aussi","LinkedIn comme média, angles collectifs, presse régionale, podcasts","Dirigeants|RP"],
+["Voix","Des agences passées restées sur le produit","Une stratégie de marque, de dirigeant et de communauté","Tous les leviers"],
+["Capital","Crowdcube à 70 k€ : « ça ne va pas nous sauver »","Base clients, posts sponsorisés de Nadir, lives, paliers","CRM|Trusted ads|Dirigeants"],
+["Capital","Une première levée trop communautaire","Élargir : entrepreneurs, Lyonnais, épargnants made in France","Influence|Trusted ads"],
+["Capital","Des investisseurs néophytes","Pédagogie en 3 minutes, FAQ, risques expliqués","Dirigeants|CRM"],
+["Capital","Un codir de 4 amis d’enfance, facile à attaquer","Montrer qui fait Naali : 60 % de femmes, Dr Estelle Enaud, les managers","Storytelling|Dirigeants"],
+["Image","La peur de la fachosphère et d’un procès d’intention","Lignes rouges, veille quotidienne, protocole de crise, X sans débat","Social"],
+["Image","La crainte de finir comme d’autres fondateurs exposés","Ne jamais surpromettre : chiffres vérifiés, identiques partout","RP|Dirigeants"]];
+const F=["Toutes",...new Set(P.map(p=>p[0]))];
+const fam=document.getElementById('fam'),tb=document.querySelector('#ptab tbody');let cur="Toutes";
+const draw=()=>{tb.innerHTML=P.filter(p=>cur==="Toutes"||p[0]===cur).map(p=>`<tr><td><span class="tag">${esc(p[0])}</span></td><td>${esc(p[1])}</td><td>${esc(p[2])}</td><td>${p[3].split('|').map(l=>`<span class="lv">${esc(l)}</span>`).join('')}</td></tr>`).join('');fam.innerHTML=F.map(f=>`<button type="button" aria-pressed="${f===cur}" data-f="${esc(f)}">${esc(f)}${f==="Toutes"?` · ${P.length}`:""}</button>`).join('')};
+fam.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.f;draw();fam.querySelector(`[data-f="${CSS.escape(cur)}"]`)?.focus()});
+draw();
+
+const C=[
+[12,"sam.","Le grand départ","Lancement du calendrier et du film manifeste.","les 77 amis actionnaires","Film + LinkedIn",1],
+[13,"dim.","La banque","Un compte qu’on ne nous ouvrait pas.","le premier partenaire bancaire qui a dit oui","Épisode court"],
+[14,"lun.","Fabriquer","250 000 € des proches, en plein Covid.","les proches du premier tour","LinkedIn + story"],
+[15,"mar.","Le désert","4 200 km, 40 pharmacies par jour.","les ~100 pharmacies de 2022","Trusted ad pharmacien"],
+[16,"mer.","La télé","Quatre candidatures, trois refus.","l’équipe qui a tenu le choc des commandes","Épisode court"],
+[17,"jeu.","La science","Le safran extrait chez nous, à Lyon.","Dr Estelle Enaud et la R&D","Carrousel coulisses"],
+[18,"ven.","La paperasse","8 mois de contrôle pour une note de repas livré. Avec humour.","notre expert-comptable","LinkedIn, validé avocat"],
+[19,"sam.","Ceux qui sont restés","Les équipes, la fatigue, la fierté.","les salariés volontaires","Portraits"],
+[20,"dim.","Ce que change ta participation","Pédagogie de l’investissement, risques compris.","les 500 premiers investisseurs","Email + live",1],
+[21,"lun.","Les agriculteurs","« Nous travaillons directement avec eux. »","les familles qui cultivent notre safran","Vidéo"],
+[22,"mar.","Les 3 000 messages","Lire à voix haute ce qu’on a reçu.","les soutiens anonymes","Trusted ad client"],
+[23,"mer.","Une voix extérieure","Un entrepreneur ou la French Tech prend la parole.","les entrepreneurs qui nous défendent","Influence"],
+[24,"jeu.","Le meilleur reste à écrire","Bilan, merci, dernier appel à l’offre soutiens.","toi, qui lis ceci","Tous canaux",1]];
+document.getElementById('cal').innerHTML=C.map(d=>`<div class="day${d[6]?" key":""}"><span class="n">${d[0]}</span><span class="w">${d[1]} déc.</span><h3>${esc(d[2])}</h3><p>${esc(d[3])}</p><p style="margin-top:8px"><b>Merci à</b> ${esc(d[4])}</p><span class="ch">${esc(d[5])}</span></div>`).join('');
+
+const D=[
+["Ven. 11",[["Stratégie","Ce rendez-vous : validation du plan, des lignes rouges, du kit de parole v1"],["Ads","Sélection des 10 premiers relais de confiance : clients, pharmaciens, entrepreneurs"]]],
+["Sam. 12",[["Storytelling","Lancement du calendrier de l’Avent et du film manifeste"],["Tournage","Une demi-journée : 6 vidéos face caméra"]]],
+["Dim. 13",[["CRM","Email 1 à la base clients : l’histoire et deux façons d’aider"],["Ventes","Offre dédiée aux soutiens en ligne"]]],
+["Lun. 14",[["RP","Media training de 2 h, envoi du dossier à la presse régionale"],["Ads","Lancement des trusted ads : posts de Nadir sur LinkedIn, témoignages clients sur Meta"],["Dirigeants","Live Q&A investisseurs n°1"]]],
+["Mar. 15",[["Influence","Activation du cercle 1 : posts croisés French Tech, syndicat, Jean-Michel Aulas si validé"],["Influence","Lancement du programme ambassadeurs parmi les 3 000 commentaires"]]],
+["Mer. 16",[["Ads","Premier arbitrage : on coupe ce qui ne marche pas, on accélère ce qui passe sous 22 €"],["CRM","Email 2 : ce que change ta participation"]]],
+["Jeu. 17",[["Pharmacies","Courrier des fondateurs aux 1 700 officines, trusted ads locales"],["Dirigeants","Live Q&A n°2"]]],
+["Ven. 18",[["CRM","Email 3 et SMS : la dernière ligne droite"],["RP","Proposition de tribune collective aux dirigeants signataires"]]],
+["Sam. 19 – dim. 20",[["Pilotage","Relances, bilan chiffré avec la finance, décision sur la suite de la levée"]]]];
+document.getElementById('days').innerHTML=D.map(d=>`<div class="row"><span class="d">${esc(d[0])}</span><ul>${d[1].map(a=>`<li><i>${esc(a[0])}</i>${esc(a[1])}</li>`).join('')}</ul></div>`).join('');
+
+const CH=[[0,"Ne pas ouvrir avant 2046"],[42,"Bataille 1 · La banque"],[58,"Bataille 2 · Fabriquer"],[80,"Bataille 3 · Le désert"],[108,"Bataille 4 · La télé"],[132,"Bataille 5 · La croissance"],[164,"Bataille 6 · « Ils sont arrivés »"],[198,"Le pourquoi"],[220,"Le jury, c’étaient eux"],[248,"Les médailles"],[270,"Devenez actionnaire"]];
+const v=document.getElementById('film'),ch=document.getElementById('chap'),fmt=s=>`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;
+ch.innerHTML=CH.map((c,i)=>`<button type="button" data-i="${i}"><b>${fmt(c[0])}</b><span>${esc(c[1])}</span></button>`).join('');
+ch.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;v.currentTime=CH[+b.dataset.i][0];const pr=v.play();if(pr)pr.catch(()=>{})});
+v.addEventListener('timeupdate',()=>{let k=0;CH.forEach((c,i)=>{if(v.currentTime>=c[0])k=i});ch.querySelectorAll('button').forEach((b,i)=>b.classList.toggle('on',i===k))});
+const M=["Déc.","Janv.","Févr.","Mars","Avr.","Mai"];
+const G=[
+["Storytelling",[[0,.7,"Avent",1],[.7,6,"Récit en épisodes, films, portraits"]]],
+["Dirigeants",[[0,6,"LinkedIn, lives, newsletter"]]],
+["Influence",[[0,1,"Ambassadeurs"],[1,4.5,"Créateurs"]]],
+["RP et podcasts",[[0,.7,"Kit"],[1,2,"Régionale"],[2,2.7,"Tribune",1],[2.7,6,"Podcasts, presse nationale"]]],
+["Trusted ads",[[0,.7,"Sprint",1],[.7,6,"Continu, budget piloté"]]],
+["Social et e-réputation",[[0,6,"Veille quotidienne, protocole de crise"]]],
+["CRM",[[0,.7,"Séquence",1],[.7,6,"Lettres et parrainage"]]],
+["Pharmacies",[[0,3,"Courrier, kit, formation"]]],
+["Communauté",[[1,6,"Club des soutiens, mur des soutiens"]]],
+["Événements",[[3,3.9,"Portes ouvertes",1],[4,5.1,"Soirée investisseurs",1]]]];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll('.rest>div,.fg,.ob,.pil>div,.rl,.mo,.qd,.lev .side,.acts li,.day,.row,.ph,.og,.dec>div,.card,h2,.lead,.quote,.pivot,.gr').forEach((el,i)=>{if(el.closest('header'))return;el.classList.add('rv');el.style.transitionDelay=`${(i%6)*70}ms`});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach(el=>RM?el.classList.add('vis'):io.observe(el));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const t=+e.target.dataset.c;if(RM)return;const t0=performance.now();const step=n=>{const k=Math.min(1,(n-t0)/1400),val=Math.round(t*(1-Math.pow(1-k,3)));e.target.textContent=val.toLocaleString('fr-FR');if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}),{threshold:.6});
+document.querySelectorAll('[data-c]').forEach(el=>cio.observe(el));
+const prog=document.getElementById('prog'),links=[...document.querySelectorAll('nav.toc a')],secs=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+let tick=false;const onScroll=()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{const d=document.documentElement;prog.style.transform=`scaleX(${d.scrollTop/((d.scrollHeight-d.clientHeight)||1)})`;let cur=null;secs.forEach(s=>{if(s.getBoundingClientRect().top<120)cur=s.id});links.forEach(a=>a.classList.toggle('act',a.getAttribute('href')==='#'+cur));tick=false})};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+document.getElementById('gantt').innerHTML=`<div class="gh"><span></span><div class="m">${M.map(m=>`<span>${m}</span>`).join('')}</div></div>`+G.map(r=>`<div class="gr"><span class="n">${esc(r[0])}</span><div class="track">${r[1].map(b=>`<span class="bar${b[3]?" s":""}" style="left:calc(${b[0]/6*100}% + 2px);width:calc(${(b[1]-b[0])/6*100}% - 4px)" title="${esc(b[2])}">${esc(b[2])}</span>`).join('')}</div></div>`).join('');
+document.querySelectorAll('.gr').forEach(el=>{el.classList.add('rv');RM?el.classList.add('vis'):io.observe(el)});
+}
+</script>
+</body>
+</html>
